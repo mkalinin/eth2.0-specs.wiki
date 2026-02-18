@@ -1,0 +1,1 @@
+https://github.com/mkalinin/eth2.0-specs.wiki.git
